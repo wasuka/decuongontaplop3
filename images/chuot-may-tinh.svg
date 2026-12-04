@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 270" role="img" aria-label="Chuột máy tính có các mũi tên chỉ vào ba bộ phận a, b, c">
+  <rect width="540" height="270" fill="#f8fafc" rx="16"/>
+
+  <!-- Mouse cable -->
+  <path d="M270 52 C270 25, 295 16, 325 22" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Mouse shadow -->
+  <ellipse cx="274" cy="238" rx="64" ry="12" fill="#cbd5e1" opacity="0.7"/>
+
+  <!-- Mouse body -->
+  <path d="M214 118 C214 68, 240 48, 270 48 C300 48, 326 68, 326 118 L324 176 C324 214, 298 234, 270 234 C242 234, 216 214, 216 176 Z"
+        fill="#e2e8f0" stroke="#334155" stroke-width="4"/>
+
+  <!-- Left button (a) -->
+  <path d="M215 118 C215 70, 240 50, 268 49 L268 124 L215 124 Z"
+        fill="#bfdbfe" stroke="#334155" stroke-width="3.5"/>
+
+  <!-- Right button (b) -->
+  <path d="M272 49 C300 50, 325 70, 325 118 L325 124 L272 124 Z"
+        fill="#fde68a" stroke="#334155" stroke-width="3.5"/>
+
+  <!-- Lower body shading -->
+  <path d="M216 124 L324 124 L324 176 C324 212, 298 232, 270 232 C242 232, 216 212, 216 176 Z"
+        fill="#cbd5e1" stroke="#334155" stroke-width="3.5"/>
+
+  <!-- Scroll wheel (c) -->
+  <rect x="260" y="68" width="20" height="44" rx="10" fill="#475569" stroke="#1e293b" stroke-width="3"/>
+  <line x1="264" y1="80" x2="276" y2="80" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+  <line x1="264" y1="90" x2="276" y2="90" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+  <line x1="264" y1="100" x2="276" y2="100" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Arrow a) -> Left button -->
+  <defs>
+    <marker id="arrowBlue" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowAmber" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#d97706"/>
+    </marker>
+    <marker id="arrowPurple" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+
+  <!-- Callout a) -->
+  <rect x="34" y="68" width="112" height="46" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+  <text x="90" y="98" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#1d4ed8">a) ......</text>
+  <line x1="146" y1="91" x2="232" y2="91" stroke="#2563eb" stroke-width="3.5" marker-end="url(#arrowBlue)"/>
+
+  <!-- Callout b) -->
+  <rect x="394" y="54" width="112" height="46" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="3"/>
+  <text x="450" y="84" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#b45309">b) ......</text>
+  <line x1="394" y1="78" x2="306" y2="88" stroke="#d97706" stroke-width="3.5" marker-end="url(#arrowAmber)"/>
+
+  <!-- Callout c) -->
+  <rect x="394" y="138" width="112" height="46" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="3"/>
+  <text x="450" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#6d28d9">c) ......</text>
+  <line x1="394" y1="158" x2="285" y2="100" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#arrowPurple)"/>
+</svg>

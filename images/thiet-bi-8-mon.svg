@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" role="img" aria-label="8 thiết bị được đánh số từ 1 đến 8: Màn hình, Chuột, Nồi cơm điện, Máy sấy tóc, Thân máy, Tủ lạnh, Bàn phím, Quạt điện">
+  <rect width="680" height="310" fill="#f8fafc" rx="16" stroke="#e2e8f0" stroke-width="2"/>
+
+  <!-- Row 1 -->
+  <!-- 1. Màn hình -->
+  <g transform="translate(18, 16)">
+    <rect width="150" height="132" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <rect x="26" y="18" width="98" height="62" rx="6" fill="#38bdf8" stroke="#1e293b" stroke-width="4"/>
+    <rect x="33" y="25" width="84" height="48" rx="3" fill="#bae6fd"/>
+    <rect x="66" y="80" width="18" height="12" fill="#475569"/>
+    <rect x="48" y="90" width="54" height="6" rx="3" fill="#334155"/>
+    <circle cx="34" cy="115" r="11" fill="#2563eb"/>
+    <text x="34" y="120" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1</text>
+    <text x="52" y="120" fill="#0f172a" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Màn hình</text>
+  </g>
+
+  <!-- 2. Chuột -->
+  <g transform="translate(182, 16)">
+    <rect width="150" height="132" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <path d="M75 24 C75 15, 86 12, 95 16" fill="none" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+    <rect x="52" y="26" width="46" height="68" rx="23" fill="#e2e8f0" stroke="#334155" stroke-width="3.5"/>
+    <line x1="52" y1="54" x2="98" y2="54" stroke="#334155" stroke-width="2.5"/>
+    <line x1="75" y1="26" x2="75" y2="54" stroke="#334155" stroke-width="2.5"/>
+    <rect x="71" y="34" width="8" height="14" rx="4" fill="#475569"/>
+    <circle cx="44" cy="115" r="11" fill="#2563eb"/>
+    <text x="44" y="120" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="13" font-weight="bold">2</text>
+    <text x="62" y="120" fill="#0f172a" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Chuột</text>
+  </g>
+
+  <!-- 3. Nồi cơm điện -->
+  <g transform="translate(346, 16)">
+    <rect width="150" height="132" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <path d="M48 34 Q75 18 102 34 Z" fill="#f97316" stroke="#9a3412" stroke-width="3"/>
+    <rect x="44" y="34" width="62" height="54" rx="10" fill="#fed7aa" stroke="#9a3412" stroke-width="3"/>
+    <rect x="36" y="42" width="8" height="16" rx="3" fill="#9a3412"/>
+    <rect x="106" y="42" width="8" height="16" rx="3" fill="#9a3412"/>
+    <rect x="64" y="58" width="22" height="12" rx="4" fill="#ea580c"/>
+    <circle cx="24" cy="115" r="11" fill="#2563eb"/>
+    <text x="24" y="120" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="13" font-weight="bold">3</text>
+    <text x="40" y="120" fill="#0f172a" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold">Nồi cơm điện</text>
+  </g>
+
+  <!-- 4. Máy sấy tóc -->
+  <g transform="translate(510, 16)">
+    <rect width="150" height="132" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <path d="M40 34 L94 28 C108 28, 112 58, 94 60 L40 54 Z" fill="#ec4899" stroke="#9d174d" stroke-width="3"/>
+    <rect x="34" y="36" width="8" height="16" rx="2" fill="#9d174d"/>
+    <path d="M84 58 L98 92 L82 94 L72 58 Z" fill="#f472b6" stroke="#9d174d" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="26" cy="115" r="11" fill="#2563eb"/>
+    <text x="26" y="120" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="13" font-weight="bold">4</text>
+    <text x="42" y="120" fill="#0f172a" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold">Máy sấy tóc</text>
+  </g>
+
+  <!-- Row 2 -->
+  <!-- 5. Thân máy -->
+  <g transform="translate(18, 162)">
+    <rect width="150" height="132" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <rect x="48" y="16" width="54" height="78" rx="6" fill="#475569" stroke="#1e293b" stroke-width="3.5"/>
+    <rect x="56" y="25" width="38" height="10" rx="2" fill="#94a3b8"/>
+    <rect x="56" y="40" width="38" height="6" rx="2" fill="#94a3b8"/>
+    <circle cx="75" cy="64" r="7" fill="#38bdf8" stroke="#0f172a" stroke-width="2"/>
+    <line x1="58" y1="80" x2="92" y2="80" stroke="#cbd5e1" stroke-width="2.5"/>
+    <circle cx="34" cy="115" r="11" fill="#2563eb"/>
+    <text x="34" y="120" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="13" font-weight="bold">5</text>
+    <text x="52" y="120" fill="#0f172a" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Thân máy</text>
+  </g>
+
+  <!-- 6. Tủ lạnh -->
+  <g transform="translate(182, 162)">
+    <rect width="150" height="132" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <rect x="46" y="14" width="58" height="82" rx="7" fill="#e0f2fe" stroke="#0369a1" stroke-width="3.5"/>
+    <line x1="46" y1="46" x2="104" y2="46" stroke="#0369a1" stroke-width="3"/>
+    <line x1="94" y1="24" x2="94" y2="38" stroke="#0284c7" stroke-width="4" stroke-linecap="round"/>
+    <line x1="94" y1="56" x2="94" y2="76" stroke="#0284c7" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="42" cy="115" r="11" fill="#2563eb"/>
+    <text x="42" y="120" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="13" font-weight="bold">6</text>
+    <text x="60" y="120" fill="#0f172a" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Tủ lạnh</text>
+  </g>
+
+  <!-- 7. Bàn phím -->
+  <g transform="translate(346, 162)">
+    <rect width="150" height="132" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <rect x="18" y="34" width="114" height="48" rx="6" fill="#334155" stroke="#0f172a" stroke-width="3"/>
+    <!-- Key rows -->
+    <g fill="#e2e8f0">
+      <rect x="25" y="41" width="10" height="8" rx="1.5"/><rect x="38" y="41" width="10" height="8" rx="1.5"/>
+      <rect x="51" y="41" width="10" height="8" rx="1.5"/><rect x="64" y="41" width="10" height="8" rx="1.5"/>
+      <rect x="77" y="41" width="10" height="8" rx="1.5"/><rect x="90" y="41" width="10" height="8" rx="1.5"/>
+      <rect x="103" y="41" width="22" height="8" rx="1.5"/>
+
+      <rect x="25" y="53" width="14" height="8" rx="1.5"/><rect x="42" y="53" width="10" height="8" rx="1.5"/>
+      <rect x="55" y="53" width="10" height="8" rx="1.5"/><rect x="68" y="53" width="10" height="8" rx="1.5"/>
+      <rect x="81" y="53" width="10" height="8" rx="1.5"/><rect x="94" y="53" width="10" height="8" rx="1.5"/>
+      <rect x="107" y="53" width="18" height="8" rx="1.5"/>
+
+      <rect x="25" y="65" width="18" height="8" rx="1.5"/>
+      <rect x="47" y="65" width="52" height="8" rx="1.5"/>
+      <rect x="103" y="65" width="22" height="8" rx="1.5"/>
+    </g>
+    <circle cx="34" cy="115" r="11" fill="#2563eb"/>
+    <text x="34" y="120" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="13" font-weight="bold">7</text>
+    <text x="52" y="120" fill="#0f172a" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Bàn phím</text>
+  </g>
+
+  <!-- 8. Quạt điện -->
+  <g transform="translate(510, 162)">
+    <rect width="150" height="132" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <circle cx="75" cy="44" r="26" fill="#ecfeff" stroke="#0891b2" stroke-width="3.5"/>
+    <!-- Blades -->
+    <ellipse cx="75" cy="30" rx="6" ry="12" fill="#06b6d4"/>
+    <ellipse cx="87" cy="51" rx="6" ry="12" fill="#06b6d4" transform="rotate(120 87 51)"/>
+    <ellipse cx="63" cy="51" rx="6" ry="12" fill="#06b6d4" transform="rotate(240 63 51)"/>
+    <circle cx="75" cy="44" r="6" fill="#0e7490"/>
+    <!-- Stand -->
+    <rect x="71" y="70" width="8" height="18" fill="#475569"/>
+    <ellipse cx="75" cy="90" rx="22" ry="6" fill="#0891b2"/>
+    <circle cx="32" cy="115" r="11" fill="#2563eb"/>
+    <text x="32" y="120" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="13" font-weight="bold">8</text>
+    <text x="50" y="120" fill="#0f172a" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Quạt điện</text>
+  </g>
+</svg>

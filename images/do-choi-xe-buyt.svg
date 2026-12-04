@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" role="img" aria-label="Xe buýt đồ chơi">
+  <rect width="180" height="120" fill="#eff6ff" rx="14"/>
+  <!-- Bus body -->
+  <rect x="24" y="28" width="132" height="58" rx="12" fill="#f59e0b" stroke="#92400e" stroke-width="3.5"/>
+  <!-- Windows -->
+  <rect x="34" y="38" width="24" height="22" rx="4" fill="#e0f2fe" stroke="#92400e" stroke-width="2.5"/>
+  <rect x="65" y="38" width="24" height="22" rx="4" fill="#e0f2fe" stroke="#92400e" stroke-width="2.5"/>
+  <rect x="96" y="38" width="24" height="22" rx="4" fill="#e0f2fe" stroke="#92400e" stroke-width="2.5"/>
+  <rect x="127" y="38" width="20" height="32" rx="4" fill="#bae6fd" stroke="#92400e" stroke-width="2.5"/>
+  <!-- Stripe -->
+  <rect x="26" y="66" width="96" height="8" fill="#fef3c7"/>
+  <!-- Headlight -->
+  <circle cx="151" cy="76" r="4" fill="#fef08a" stroke="#92400e" stroke-width="1.5"/>
+  <!-- Wheels -->
+  <circle cx="54" cy="88" r="14" fill="#334155" stroke="#0f172a" stroke-width="3"/>
+  <circle cx="54" cy="88" r="5" fill="#cbd5e1"/>
+  <circle cx="126" cy="88" r="14" fill="#334155" stroke="#0f172a" stroke-width="3"/>
+  <circle cx="126" cy="88" r="5" fill="#cbd5e1"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" role="img" aria-label="Cái vợt thể thao">
+  <rect width="180" height="120" fill="#eff6ff" rx="14"/>
+  <g transform="translate(92, 58) rotate(38)">
+    <!-- Handle -->
+    <rect x="-5" y="22" width="10" height="34" rx="4" fill="#2563eb" stroke="#1e3a8a" stroke-width="2.5"/>
+    <line x1="-5" y1="30" x2="5" y2="30" stroke="#93c5fd" stroke-width="2"/>
+    <line x1="-5" y1="39" x2="5" y2="39" stroke="#93c5fd" stroke-width="2"/>
+    <line x1="-5" y1="48" x2="5" y2="48" stroke="#93c5fd" stroke-width="2"/>
+    <!-- Throat -->
+    <path d="M-3 22 L-12 6 M3 22 L12 6" stroke="#1e3a8a" stroke-width="3" stroke-linecap="round"/>
+    <!-- Head frame -->
+    <ellipse cx="0" cy="-16" rx="22" ry="28" fill="#ffffff" stroke="#16a34a" stroke-width="5"/>
+    <!-- Strings -->
+    <g stroke="#94a3b8" stroke-width="1.4">
+      <line x1="-12" y1="-39" x2="-12" y2="7"/>
+      <line x1="-4" y1="-43" x2="-4" y2="11"/>
+      <line x1="4" y1="-43" x2="4" y2="11"/>
+      <line x1="12" y1="-39" x2="12" y2="7"/>
+      <line x1="-19" y1="-30" x2="19" y2="-30"/>
+      <line x1="-21" y1="-21" x2="21" y2="-21"/>
+      <line x1="-21" y1="-12" x2="21" y2="-12"/>
+      <line x1="-19" y1="-3" x2="19" y2="-3"/>
+    </g>
+  </g>
+</svg>
