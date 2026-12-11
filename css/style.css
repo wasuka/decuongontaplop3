@@ -850,6 +850,7 @@ body {
   border: 1.5px solid #fde68a;
   color: #78350f;
   font-weight: 700;
+  white-space: pre-line;
 }
 
 /* ---------------------------------------------------------------------
@@ -1029,6 +1030,10 @@ body {
   gap: 12px;
 }
 
+.fill-grid.fill-list {
+  grid-template-columns: 1fr;
+}
+
 .fill-item {
   background: #f8fafc;
   border: 2px solid var(--border);
@@ -1049,13 +1054,39 @@ body {
   background: #fef2f2;
 }
 
+.fill-item-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.fill-thumb {
+  width: 118px;
+  max-width: 34%;
+  height: auto;
+  border-radius: 10px;
+  border: 1.5px solid var(--border);
+  background: #ffffff;
+  flex-shrink: 0;
+}
+
+.fill-item-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
 .fill-label {
-  font-size: 15px;
-  font-weight: 900;
+  font-size: 15.5px;
+  font-weight: 800;
   color: var(--primary-dark);
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 8px;
+  white-space: pre-line;
 }
 
 .fill-input {

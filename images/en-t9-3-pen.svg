@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 110" role="img" aria-label="A pen">
+  <rect width="150" height="110" fill="#eff6ff" rx="12"/>
+  <g transform="translate(76, 56) rotate(-42)">
+    <rect x="-36" y="-9" width="66" height="18" rx="6" fill="#2563eb" stroke="#1e3a8a" stroke-width="2.5"/>
+    <rect x="6" y="-9" width="8" height="18" fill="#facc15" stroke="#1e3a8a" stroke-width="2"/>
+    <polygon points="-36,-8 -52,0 -36,8" fill="#e2e8f0" stroke="#1e293b" stroke-width="2"/>
+    <line x1="-52" y1="0" x2="-41" y2="0" stroke="#1e293b" stroke-width="2"/>
+    <path d="M12 -9 L32 -9 L32 -13" fill="none" stroke="#facc15" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -106,9 +106,17 @@
 
   function normalizeText(str) {
     return String(str ?? "")
+      .replace(/[’‘]/g, "'")
       .trim()
       .toLowerCase()
       .replace(/\s+/g, " ");
+  }
+
+  function normalizeLoose(str) {
+    return normalizeText(str)
+      .replace(/[.!?]+$/g, "")
+      .replace(/\s*,\s*/g, ", ")
+      .trim();
   }
 
   function getSubjectStorageKey(subject) {
@@ -491,10 +499,15 @@
       let correct = 0;
       const details = q.blanks.map((b) => {
         const userVal = normalizeText(ans && ans[b.id]);
-        const accepted = Array.isArray(b.accepts)
-          ? b.accepts.map(normalizeText)
-          : [normalizeText(b.answer || b.displayAnswer)];
-        const ok = userVal.length > 0 && accepted.includes(userVal);
+        const userLoose = normalizeLoose(ans && ans[b.id]);
+        const rawList = Array.isArray(b.accepts)
+          ? b.accepts
+          : [b.answer || b.displayAnswer];
+        const acceptedExact = rawList.map(normalizeText);
+        const acceptedLoose = rawList.map(normalizeLoose);
+        const ok =
+          userVal.length > 0 &&
+          (acceptedExact.includes(userVal) || acceptedLoose.includes(userLoose));
         if (ok) correct += 1;
         return { blank: b, userRaw: (ans && ans[b.id]) || "", ok };
       });
@@ -610,6 +623,11 @@
     `;
   }
 
+  function renderContextBoxHtml(q) {
+    if (!q.contextBox) return "";
+    return `<div class="context-box">${escapeHtml(q.contextBox)}</div>`;
+  }
+
   function renderQuestionBody(q) {
     switch (q.type) {
       case "multiple_choice":
@@ -663,6 +681,7 @@
       .join("");
 
     return `
+      ${renderContextBoxHtml(q)}
       ${renderMediaHtml(q)}
       ${subPromptHtml}
       <div class="mc-options ${hasVisualOptions ? "mc-options-visual" : ""}">${optionsHtml}</div>
@@ -697,14 +716,18 @@
     `;
   }
 
-  // Dạng 3: Nhìn hình điền đáp án
+  // Dạng 3: Nhìn hình điền đáp án (hỗ trợ cả ô chữ dạng lưới hoặc danh sách kèm ảnh từng dòng)
   function renderImageFill(q) {
     const ansObj = state.answers[q.id] || {};
+    const listClass = q.layout === "list" ? "fill-list" : "";
     const blanksHtml = q.blanks
       .map((b) => {
         const val = ansObj[b.id] || "";
-        return `
-          <div class="fill-item" data-blank-id="${escapeHtml(b.id)}">
+        const imgHtml = b.image
+          ? `<img class="fill-thumb" src="${escapeHtml(b.image)}" alt="${escapeHtml(b.imageAlt || b.label)}" />`
+          : "";
+        const inner = `
+          <div class="fill-item-body">
             <label class="fill-label" for="input_${escapeHtml(q.id)}_${escapeHtml(b.id)}">
               <span>${escapeHtml(b.label)}</span>
               <span class="fill-mini-status"></span>
@@ -720,12 +743,18 @@
             />
           </div>
         `;
+        return `
+          <div class="fill-item" data-blank-id="${escapeHtml(b.id)}">
+            ${imgHtml ? `<div class="fill-item-row">${imgHtml}${inner}</div>` : inner}
+          </div>
+        `;
       })
       .join("");
 
     return `
+      ${renderContextBoxHtml(q)}
       ${renderMediaHtml(q)}
-      <div class="fill-grid">${blanksHtml}</div>
+      <div class="fill-grid ${listClass}">${blanksHtml}</div>
     `;
   }
 
@@ -783,6 +812,7 @@
       });
 
     return `
+      ${renderContextBoxHtml(q)}
       <div class="word-bank-box">
         <span class="word-bank-label">Các cụm từ cho trước:</span>
         <div class="word-bank-chips">${chipsHtml}</div>
@@ -795,6 +825,8 @@
   // Dạng 5: Chọn Đúng / Sai cho các mệnh đề
   function renderTrueFalse(q) {
     const ansObj = state.answers[q.id] || {};
+    const trueLabel = q.trueLabel || "Đúng (Đ)";
+    const falseLabel = q.falseLabel || "Sai (S)";
     const rowsHtml = q.statements
       .map((st, idx) => {
         const val = ansObj[st.id];
@@ -811,7 +843,7 @@
                 data-st-id="${escapeHtml(st.id)}"
                 data-val="true"
               >
-                Đúng (Đ)
+                ${escapeHtml(trueLabel)}
               </button>
               <button
                 type="button"
@@ -819,7 +851,7 @@
                 data-st-id="${escapeHtml(st.id)}"
                 data-val="false"
               >
-                Sai (S)
+                ${escapeHtml(falseLabel)}
               </button>
             </div>
           </div>
@@ -827,7 +859,10 @@
       })
       .join("");
 
-    return `<div class="tf-list">${rowsHtml}</div>`;
+    return `
+      ${renderContextBoxHtml(q)}
+      <div class="tf-list">${rowsHtml}</div>
+    `;
   }
 
   // Dạng 6: Nối câu ở 2 bảng
@@ -906,6 +941,7 @@
       .join("");
 
     return `
+      ${renderContextBoxHtml(q)}
       <div class="matching-instruction">
         <span>👉 Bấm 1 ô ở Cột A, sau đó bấm 1 ô ở Cột B để nối thành cặp.</span>
         <button type="button" class="matching-clear-btn" data-action="clear-matching">
@@ -986,11 +1022,12 @@
         const questionsHtml = sec.questions
           .map((q) => {
             const isEssay = q.type === "essay";
+            const badgeText = q.numberLabel || `Câu ${q._number}`;
             return `
               <article class="question-card" id="card_${escapeHtml(q.id)}" data-qid="${escapeHtml(q.id)}" data-type="${escapeHtml(q.type)}">
                 <div class="question-head">
                   <div class="question-meta">
-                    <span class="question-number">Câu ${q._number}</span>
+                    <span class="question-number">${escapeHtml(badgeText)}</span>
                     <span class="question-type-tag">${escapeHtml(q.typeLabel || "")}</span>
                   </div>
                   <span class="question-status-badge" id="badge_${escapeHtml(q.id)}"></span>
@@ -1520,6 +1557,8 @@
     }
 
     if (q.type === "true_false") {
+      const trueLabel = q.trueLabel || "Đúng (Đ)";
+      const falseLabel = q.falseLabel || "Sai (S)";
       const itemsHtml = result.details
         .map((d) => {
           const row = card.querySelector(`.tf-row[data-st-id="${d.st.id}"]`);
@@ -1533,15 +1572,15 @@
               selectedBtn.classList.add(d.ok ? "is-ok-selected" : "is-bad-selected");
             }
           }
-          const ansText = d.st.answer ? "Đúng (Đ)" : "Sai (S)";
+          const ansText = d.st.answer ? trueLabel : falseLabel;
           const userText =
-            d.userVal === true ? "Đúng (Đ)" : d.userVal === false ? "Sai (S)" : "Chưa chọn";
+            d.userVal === true ? trueLabel : d.userVal === false ? falseLabel : "Chưa chọn";
           const stTitle = d.st.label ? `${escapeHtml(d.st.label)})` : `Ý ${d.idx + 1}`;
           return `
             <li class="answer-key-item ${d.ok ? "item-ok" : "item-bad"}">
               <span>
-                <strong>${stTitle}</strong> ${ansText}
-                ${!d.ok ? `<br/><small>Em chọn: ${userText}</small>` : ""}
+                <strong>${stTitle}</strong> ${escapeHtml(ansText)}
+                ${!d.ok ? `<br/><small>Em chọn: ${escapeHtml(userText)}</small>` : ""}
               </span>
               <span class="mini-pill ${d.ok ? "ok" : "bad"}">${d.ok ? "✓ Đúng" : "✗ Sai"}</span>
             </li>
@@ -1550,7 +1589,7 @@
         .join("");
 
       answerCol.innerHTML = `
-        <h3 class="answer-panel-title">📋 Đáp án Đúng / Sai (${result.correct}/${result.total} ý)</h3>
+        <h3 class="answer-panel-title">📋 Đáp án (${result.correct}/${result.total} ý)</h3>
         <ul class="answer-key-list">${itemsHtml}</ul>
       `;
     }
@@ -1755,7 +1794,7 @@
 
     const unanswered = allQuestions.filter((q) => !isQuestionCompleted(q));
     if (unanswered.length > 0) {
-      const listNums = unanswered.map((q) => `Câu ${q._number}`).join(", ");
+      const listNums = unanswered.map((q) => q.numberLabel || `Câu ${q._number}`).join(", ");
       openConfirmModal({
         title: "Em vẫn còn câu chưa làm!",
         desc: `Em còn ${unanswered.length} câu chưa hoàn thành đủ (${listNums}). Em muốn quay lại làm tiếp hay vẫn nộp bài ngay?`,

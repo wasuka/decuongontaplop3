@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img" aria-label="Speaking Part 2 flashcards: Pair 1 pencil and nose, Pair 2 mouth and painting, Pair 3 book and library">
+  <rect width="640" height="340" fill="#f8fafc" rx="14" stroke="#e2e8f0" stroke-width="2"/>
+
+  <!-- Column headers -->
+  <rect x="16" y="12" width="296" height="28" rx="8" fill="#dbeafe"/>
+  <text x="164" y="31" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="900" fill="#1d4ed8">Flashcard 1</text>
+  <rect x="328" y="12" width="296" height="28" rx="8" fill="#fef3c7"/>
+  <text x="476" y="31" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="900" fill="#b45309">Flashcard 2</text>
+
+  <!-- Pair 1: Pencil | Nose -->
+  <g transform="translate(16, 48)">
+    <rect width="296" height="84" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="12" y="20" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#64748b">1A</text>
+    <!-- Pencil -->
+    <rect x="68" y="34" width="132" height="18" rx="3" fill="#facc15" stroke="#854d0e" stroke-width="2"/>
+    <rect x="52" y="34" width="16" height="18" rx="3" fill="#fb7185" stroke="#854d0e" stroke-width="2"/>
+    <polygon points="200,34 226,43 200,52" fill="#fde68a" stroke="#854d0e" stroke-width="2"/>
+    <polygon points="218,40 226,43 218,46" fill="#1e293b"/>
+  </g>
+  <g transform="translate(328, 48)">
+    <rect width="296" height="84" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="12" y="20" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#64748b">1B</text>
+    <!-- Nose -->
+    <path d="M138 14 C136 34, 126 42, 120 52 C116 60, 126 68, 138 64 C144 68, 154 68, 160 64 C172 68, 182 60, 178 52 C172 42, 162 34, 160 14"
+          fill="#fed7aa" stroke="#9a3412" stroke-width="2.5"/>
+  </g>
+
+  <!-- Pair 2: Mouth | Painting -->
+  <g transform="translate(16, 144)">
+    <rect width="296" height="84" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="12" y="20" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#64748b">2A</text>
+    <!-- Mouth smiling -->
+    <path d="M88 42 Q148 16 208 42 Q148 76 88 42 Z" fill="#ef4444" stroke="#991b1b" stroke-width="3"/>
+    <path d="M104 42 Q148 34 192 42 Q148 52 104 42 Z" fill="#ffffff"/>
+  </g>
+  <g transform="translate(328, 144)">
+    <rect width="296" height="84" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="12" y="20" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#64748b">2B</text>
+    <!-- Girl painting on easel -->
+    <circle cx="106" cy="30" r="11" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+    <rect x="96" y="42" width="20" height="28" rx="5" fill="#ec4899"/>
+    <line x1="116" y1="50" x2="144" y2="42" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+    <!-- Easel -->
+    <line x1="164" y1="20" x2="148" y2="76" stroke="#92400e" stroke-width="3"/>
+    <line x1="176" y1="20" x2="192" y2="76" stroke="#92400e" stroke-width="3"/>
+    <rect x="142" y="24" width="56" height="38" rx="4" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <circle cx="158" cy="38" r="6" fill="#facc15"/>
+    <path d="M148 56 L166 42 L188 56 Z" fill="#22c55e"/>
+  </g>
+
+  <!-- Pair 3: Book | Library -->
+  <g transform="translate(16, 240)">
+    <rect width="296" height="84" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="12" y="20" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#64748b">3A</text>
+    <!-- Book -->
+    <polygon points="94,38 176,26 206,54 124,68" fill="#2563eb" stroke="#1e3a8a" stroke-width="2.5"/>
+    <polygon points="124,68 206,54 206,64 124,78" fill="#ffffff" stroke="#1e3a8a" stroke-width="2"/>
+  </g>
+  <g transform="translate(328, 240)">
+    <rect width="296" height="84" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="12" y="20" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#64748b">3B</text>
+    <!-- Library shelves -->
+    <rect x="88" y="14" width="120" height="58" rx="4" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+    <line x1="88" y1="34" x2="208" y2="34" stroke="#92400e" stroke-width="2"/>
+    <line x1="88" y1="53" x2="208" y2="53" stroke="#92400e" stroke-width="2"/>
+    <rect x="96" y="18" width="10" height="15" fill="#ef4444"/><rect x="109" y="19" width="9" height="14" fill="#3b82f6"/>
+    <rect x="122" y="18" width="11" height="15" fill="#10b981"/><rect x="137" y="19" width="10" height="14" fill="#f59e0b"/>
+    <rect x="152" y="18" width="10" height="15" fill="#8b5cf6"/><rect x="166" y="19" width="10" height="14" fill="#ec4899"/>
+    <rect x="180" y="18" width="12" height="15" fill="#06b6d4"/>
+    <rect x="98" y="38" width="12" height="14" fill="#2563eb"/><rect x="114" y="38" width="12" height="14" fill="#f97316"/>
+    <rect x="132" y="38" width="12" height="14" fill="#16a34a"/><rect x="150" y="38" width="12" height="14" fill="#ef4444"/>
+    <rect x="168" y="38" width="14" height="14" fill="#6366f1"/><rect x="186" y="38" width="12" height="14" fill="#eab308"/>
+  </g>
+</svg>
